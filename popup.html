@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>T&amp;C Summarizer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>T&amp;C Summarizer</h1>
+
+  <button id="summarizeBtn">Summarize this page</button>
+
+  <p id="status"></p>
+
+  <div id="result" hidden>
+    <p><strong>Page:</strong> <span id="pageTitle"></span></p>
+    <p><strong>Words found:</strong> <span id="wordCount"></span></p>
+    <p><strong>Preview:</strong></p>
+    <p id="preview"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

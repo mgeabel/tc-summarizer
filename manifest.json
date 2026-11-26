@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "T&C Summarizer",
+  "version": "0.1.0",
+  "description": "Shows the important highlights of long terms and conditions and privacy policy pages.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "T&C Summarizer"
+  }
+}
